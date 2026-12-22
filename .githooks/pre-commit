@@ -1,0 +1,12 @@
+#!/bin/sh
+# Strips GPS/metadata from staged photos and blocks unsupported files.
+set -e
+cd "$(git rev-parse --show-toplevel)"
+
+if git diff --cached --name-only --diff-filter=ACMR | grep -qiE '\.(heic|heif|zip|tiff?|dng|raw)$'; then
+  echo "pre-commit: HEIC, TIFF, RAW and ZIP files can't be committed. Convert photos to JPG first." >&2
+  exit 1
+fi
+
+git diff --cached --name-only --diff-filter=ACMR -z -- '*.[jJ][pP][gG]' '*.[jJ][pP][eE][gG]' '*.[pP][nN][gG]' '*.[wW][eE][bB][pP]' |
+  xargs -0 -r sh -c 'node tools/images.js "$@" && git add -- "$@"' sh

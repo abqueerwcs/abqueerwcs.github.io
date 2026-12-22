@@ -12,6 +12,10 @@ permalink: /events/
   <!-- <p>For any parking questions check out the <u><a href="/events/parking/">Parking Map</a></u> for the Peace Love Space.</p> -->
 
   <div class="events-list">
+    {% if not upcomingEvents.length %}
+      <p>Next date coming soon!</p>
+    {% endif %}
+
     {% for event in upcomingEvents %}
       {{ eventCard(event, highlight=loop.first, showMeta=true) }}
     {% endfor %}
