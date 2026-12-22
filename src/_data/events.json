@@ -93,5 +93,16 @@
     "time": "6:30 PM",
     "location": "Rhythm Haven Dance Studio",
     "image": "/assets/images/events/2026-11-14.png"
+  },{
+    "title": "December Queer WCS Social Dance",
+    "date": "2026-12-12",
+    "description": [
+        "A beginner lesson targeted toward folks with little to no dance experience.",
+        "A social dance with music targeted toward folks who completed the beginner lesson. The music will feature queer artists and/or queer themes.",
+        "Donation drive for <b>Casa Lola</b>: bring a donation and get in free!"
+    ],
+    "time": "6:30 PM",
+    "location": "Rhythm Haven Dance Studio",
+    "image": "/assets/images/events/2026-12-12.png"
   }
 ]
