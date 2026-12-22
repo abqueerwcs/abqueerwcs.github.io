@@ -231,15 +231,6 @@ footer {
   gap: 2rem;
 }
 
-/* Email signup gets its own centered row under the other footer columns */
-.footer-mailing {
-  grid-column: 1 / -1;
-  justify-self: center;
-  width: 100%;
-  max-width: 500px;
-  text-align: center;
-}
-
 /* =========================
    SOCIAL LINKS
 ========================= */
@@ -746,7 +737,7 @@ footer {
   }
 
   .footer-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1.5fr;
   }
 
   .carousel {
